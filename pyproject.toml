@@ -1,0 +1,14 @@
+[project]
+name = "gaugepass"
+version = "1.0.0"
+description = "Reliable GP01 gauge transport with silent MTU downgrade and late-packet retransmission"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "gaugepass" }]
+dependencies = []
+
+[project.scripts]
+gaugepass = "gaugepass.cli:main"
+
+[tool.setuptools]
+packages = ["gaugepass"]

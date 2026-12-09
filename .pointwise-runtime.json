@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [
+    ["python3", "-B", "-m", "compileall", "-q", "gaugepass", "tests"]
+  ],
+  "verify": ["python3", "-B", "-m", "unittest", "discover", "-s", "tests"],
+  "demo": ["python3", "-B", "-m", "gaugepass.cli", "demo", "--base", "demo_data"]
+}
